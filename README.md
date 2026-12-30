@@ -1,6 +1,6 @@
 # Linux server lab
 
-I added an Ubuntu server to a virtual network in GNS3, a tool for building virtual networks with real operating systems. The server is behind pfSense, which is the router and firewall. At first the server wasn't online. This page shows how I looked for the causes, and how I set up the server after that.
+I added an Ubuntu server to a virtual network in GNS3, a tool for building virtual networks with real operating systems. The server is behind pfSense, which is the router and firewall. At first the server wasn't online. This page shows how I looked for the causes and how I set up the server.
 
 - **Tools:** GNS3 2.2.59, pfSense 2.7.2, Ubuntu Server 24.04
 - **When:** October 2026, study project
@@ -117,3 +117,4 @@ TriggeredBy: ● ssh.socket
 - [Netplan: file permissions](https://netplan.readthedocs.io/en/stable/security/)
 - [Ubuntu: SSH starts when someone connects](https://discourse.ubuntu.com/t/sshd-now-uses-socket-based-activation-ubuntu-22-10-and-later/30189)
 - [Ubuntu: OpenSSH server and SSH keys](https://ubuntu.com/server/docs/how-to/security/openssh-server/)
+- [Microsoft: why SSH keys are safer than passwords](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/create-ssh-keys-detailed)
